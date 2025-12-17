@@ -1,0 +1,30 @@
+Project Description
+
+Expense Manager is a simple Python project that helps groups of people split shared expenses fairly and clearly.
+It calculates who owes whom and how much, based on who paid and who was involved in each expense.
+
+Perfect for:
+Friends sharing trips
+Roommates splitting bills
+Group outings and daily expenses
+
+What This Project Does
+Add people involved in expense sharing
+
+Record expenses with:
+Who paid
+Total amount
+People involved
+Automatically splits the amount equally
+Calculates final balances
+Shows clear settlement instructions (who pays whom)
+
+
+How It Works
+A payer adds an expense
+The amount is split equally among members
+Each person’s balance is updated
+
+Final settlement shows:
+Debtors (who need to pay)
+Creditors (who should receive money)
